@@ -34,7 +34,7 @@ Currently working as a Research Contractor on AI for Agriculture within the BRID
 BRIDGE-AI Project (Horizon Europe), SERCOM Lab  
 Oct 2026 – Present
 
-Working on data curation and knowledge-base development for a RAG-based agricultural assistant, focusing on pomegranate cultivation.
+Developing a RAG assistant to answer farmers' questions using pomegranate research. Also contributing to the knowledge base by processing research documents and automating their annotation.
 
 **AI Engineer Intern – EssilorLuxottica**  
 Mar 2025 – Sep 2025
